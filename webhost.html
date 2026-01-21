@@ -1,0 +1,1595 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>সহজ Task - সহায়ক ইনকাম</title>
+    <meta name="description" content="Sohoj Task">
+    <link rel="canonical" href="https://webhost.free.nf/?web=96359">
+
+    <!-- Facebook / Open Graph (খুবই গুরুত্বপূর্ণ) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://webhost.free.nf/?web=96359">
+    <meta property="og:title" content="সহজ Task - সহায়ক ইনকাম">
+    <meta property="og:description" content="Sohoj Task">
+    
+    <!-- ইমেজ ফিক্স -->
+    <meta property="og:image" content="https://firebasestorage.googleapis.com/v0/b/image-to-link-6621c.appspot.com/o/storage%2Fdata%2F1000782178.png?alt=media&token=d53767b0-64c9-4492-b810-34e6b6881707">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="315">
+
+    <!-- Twitter Card -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:image" content="https://firebasestorage.googleapis.com/v0/b/image-to-link-6621c.appspot.com/o/storage%2Fdata%2F1000782178.png?alt=media&token=d53767b0-64c9-4492-b810-34e6b6881707">
+    <meta name="twitter:title" content="সহজ Task - সহায়ক ইনকাম">
+    <meta name="twitter:description" content="Sohoj Task">
+    
+    <!-- Favicon (ব্রাউজারের ট্যাবের জন্য ছোট আইকন) -->
+    <link rel="icon" href="/images/icon.png" sizes="any">
+
+    <!-- JSON-LD Schema (Ultimate Video Detection) -->
+    <script type="application/ld+json">
+    [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "name": "সহজ Task - সহায়ক ইনকাম",
+          "description": "Sohoj Task",
+          "url": "https://webhost.free.nf/?web=96359",
+          "image": "https://firebasestorage.googleapis.com/v0/b/image-to-link-6621c.appspot.com/o/storage%2Fdata%2F1000782178.png?alt=media&token=d53767b0-64c9-4492-b810-34e6b6881707"
+        }
+            ]
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- JSZip for Client Side Unzipping -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+
+    <style>
+        /* Modern UI & Cyber Esthetics */
+        :root {
+            --primary: #3b82f6;
+            --secondary: #8b5cf6;
+            --dark: #0f172a;
+        }
+        body { font-family: 'Outfit', sans-serif; background-color: var(--dark); overflow-x: hidden; }
+        
+        .glass-panel {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #60a5fa 0%, #c084fc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Animations */
+        .fade-in { animation: fadeIn 0.6s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
+
+        .scale-in { animation: scaleIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        @keyframes scaleIn { from { opacity: 0; transform: scale(0.9); } to { opacity: 1; transform: scale(1); } }
+
+        .bounce-hover:hover { animation: bounce 0.5s; }
+        @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+
+        .blob {
+            position: absolute;
+            filter: blur(80px);
+            z-index: -1;
+            animation: moveBlob 10s infinite alternate;
+        }
+        @keyframes moveBlob { from { transform: translate(0, 0); } to { transform: translate(20px, 20px); } }
+
+        /* Loader */
+        .cyber-loader {
+            width: 50px; height: 50px;
+            border: 3px solid transparent;
+            border-top-color: #3b82f6;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+        /* Page Handling */
+        .page-section { display: none; }
+        .page-section.active { display: block; }
+
+        /* Code Editor Specific */
+        .code-editor {
+            font-family: 'Fira Code', monospace;
+            background-color: #1e1e1e;
+            color: #d4d4d4;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body class="text-white min-h-screen flex flex-col relative">
+
+    <!-- Background Elements -->
+    <div class="blob bg-blue-600/30 w-96 h-96 rounded-full top-0 left-0"></div>
+    <div class="blob bg-purple-600/30 w-96 h-96 rounded-full bottom-0 right-0"></div>
+
+    <!-- MAIN APP WRAPPER -->
+    <div id="main-app">
+        
+        <!-- Navbar -->
+<nav class="fixed w-full z-50 glass-panel border-b-0 border-b-gray-800 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+        
+        <!-- Logo Section -->
+        <div class="flex items-center gap-3 cursor-pointer hover:scale-105 transition" onclick="router('home')">
+            <!-- এখানে ছবির লিঙ্ক দিন -->
+            <img src="https://webhost.free.nf/images/logo image.png" alt="Logo" class="h-10 w-auto object-contain">
+        </div>
+                
+                <div class="hidden md:flex space-x-6 items-center">
+                    <a onclick="router('home')" class="cursor-pointer hover:text-blue-400 transition">Home</a>
+                    <a onclick="router('ai-builder')" class="cursor-pointer font-bold text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-600 hover:scale-105 transition"><i class="fa-solid fa-wand-magic-sparkles"></i> AI Builder</a>
+                    <a onclick="router('features')" class="cursor-pointer hover:text-blue-400 transition">Features</a>
+                    
+                    <!-- ADMIN PANEL LINK -->
+                    <a onclick="router('admin-panel')" class="cursor-pointer font-bold text-transparent bg-clip-text bg-gradient-to-r from-red-400 to-yellow-600 hover:scale-105 transition"><i class="fa-solid fa-user-shield"></i> Admin Panel</a>
+                    <!-- END ADMIN PANEL LINK -->
+
+                    <!-- Auth State UI -->
+                    <div id="auth-buttons" class="flex gap-4">
+                        <button onclick="router('login')" class="text-gray-300 hover:text-white transition">Login</button>
+                        <button onclick="router('signup')" class="bg-blue-600 hover:bg-blue-700 px-5 py-2 rounded-full transition shadow-lg shadow-blue-500/30 hover:scale-105">Sign Up</button>
+                    </div>
+
+                    <!-- User Logged In UI -->
+                    <div id="user-menu" class="hidden flex items-center gap-4">
+                        <button onclick="router('dashboard')" class="hover:text-blue-400 transition"><i class="fa-solid fa-gauge-high"></i> Dashboard</button>
+                        <div class="relative group">
+                            <img id="user-avatar" src="https://ui-avatars.com/api/?name=User" class="w-10 h-10 rounded-full border-2 border-blue-500 cursor-pointer hover:scale-110 transition">
+                            <div class="absolute right-0 mt-2 w-48 bg-gray-900 border border-gray-700 rounded-lg shadow-xl hidden group-hover:block fade-in z-50">
+                                <a onclick="router('dashboard')" class="block px-4 py-2 hover:bg-gray-800 cursor-pointer transition">My Sites</a>
+                                <a onclick="router('settings')" class="block px-4 py-2 hover:bg-gray-800 cursor-pointer transition">Account Settings</a>
+                                <a onclick="logoutUser()" class="block px-4 py-2 text-red-400 hover:bg-gray-800 cursor-pointer transition">Logout</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- PAGE: HOME -->
+        <section id="home" class="page-section active pt-32 pb-24 px-6 relative overflow-hidden">
+            <div class="max-w-5xl mx-auto flex flex-col items-center relative z-10">
+                <div class="fade-in mb-8">
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs font-semibold tracking-wide uppercase transition hover:bg-blue-500/20 cursor-default">
+                        <span class="relative flex h-2 w-2">
+                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                          <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
+                        </span>
+                        V3.0 New AI Builder
+                    </span>
+                </div>
+
+                <h1 class="text-5xl md:text-7xl lg:text-8xl font-extrabold text-center leading-tight tracking-tight mb-6 fade-in">
+                    Deploy Your Vision <br> 
+                    <span class="gradient-text">In Seconds</span>
+                </h1>
+
+                <p class="text-gray-400 text-lg md:text-xl text-center leading-relaxed max-w-2xl mb-10 fade-in delay-100">
+                    The simplest free hosting. Drag & drop your <span class="text-white font-mono bg-gray-800 px-2 py-0.5 rounded text-base">.zip</span> or use our <span class="text-purple-400 font-bold">AI Builder</span> to create websites instantly.
+                </p>
+
+                <div class="flex items-center justify-center gap-8 mb-12 opacity-80 fade-in delay-200 grayscale hover:grayscale-0 transition duration-500">
+                    <i class="fa-brands fa-html5 text-4xl text-orange-500 hover:-translate-y-1 transition" title="HTML5"></i>
+                    <i class="fa-solid fa-wand-magic-sparkles text-4xl text-pink-500 hover:-translate-y-1 transition" title="AI Builder"></i>
+                    <i class="fa-brands fa-js text-4xl text-yellow-400 hover:-translate-y-1 transition" title="JavaScript"></i>
+                    <div class="h-8 w-px bg-gray-700"></div>
+                    <i class="fa-solid fa-file-zipper text-4xl text-purple-400 hover:-translate-y-1 transition" title="Auto Unzip"></i>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4 w-full justify-center mb-16 fade-in delay-300">
+                    <button onclick="checkAuthAndUpload()" class="bg-blue-600 hover:bg-blue-500 text-white px-8 py-4 rounded-xl font-bold text-lg shadow-lg shadow-blue-500/25 hover:shadow-blue-500/40 hover:-translate-y-1 transition-all duration-300 min-w-[180px]">
+                        <i class="fa-solid fa-cloud-arrow-up mr-2"></i> Host File
+                    </button>
+                    <button onclick="router('ai-builder')" class="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white px-8 py-4 rounded-xl font-bold text-lg shadow-lg shadow-purple-500/25 hover:-translate-y-1 transition-all duration-300 min-w-[180px]">
+                        <i class="fa-solid fa-wand-magic-sparkles mr-2"></i> Create with AI
+                    </button>
+                </div>
+
+
+<!-- 6. Fake Terminal (Compact & Clean) ADDED HERE -->
+                <div class="w-full max-w-3xl fade-in delay-500 mb-16">
+                    <div class="glass-panel rounded-xl border border-gray-700/50 shadow-2xl overflow-hidden backdrop-blur-md">
+                        <!-- Terminal Header -->
+                        <div class="bg-gray-900/80 px-4 py-3 flex items-center gap-2 border-b border-gray-800">
+                            <div class="flex gap-2">
+                                <div class="w-3 h-3 rounded-full bg-red-500/80"></div>
+                                <div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
+                                <div class="w-3 h-3 rounded-full bg-green-500/80"></div>
+                            </div>
+                            <div class="ml-4 text-xs text-gray-500 font-mono">webhost-cli — v3.0</div>
+                        </div>
+                        <!-- Terminal Body -->
+                        <div class="p-6 font-mono text-sm md:text-base bg-black/40 text-left">
+                            <div class="space-y-3">
+                                <p class="text-white"><span class="text-green-400">➜</span> <span class="text-blue-400">~</span> upload my-project.zip</p>
+                                <p class="text-gray-400 pl-4">→ Extracting files... <span class="text-green-400">Done (4.1s)</span></p>
+                                <p class="text-gray-400 pl-4">→ Optimizing assets... <span class="text-green-400">Done</span></p>
+                                <p class="text-gray-400 pl-4">→ Deploying to global edge... <span class="text-green-400">Success</span></p>
+                                <p class="text-white mt-4"><span class="text-green-400">✔</span> Site is live: <a href="https://webhost.free.nf" class="text-blue-400 underline decoration-blue-500/30 hover:decoration-blue-500 underline-offset-4 transition">https://webhost.free.nf</a><span class="animate-pulse">_</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Stats Row -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 w-full max-w-4xl mt-4 border-t border-gray-800 pt-10">
+                    <div class="text-center">
+                        <h4 class="text-2xl font-bold text-white">10M+</h4>
+                        <p class="text-gray-500 text-sm">Sites Hosted</p>
+                    </div>
+                    <div class="text-center">
+                <h4 class="text-2xl font-bold text-white">5s</h4>
+                <p class="text-gray-500 text-sm">Deploy Time</p>
+            </div>
+                    <div class="text-center">
+                        <h4 class="text-2xl font-bold text-white">AI</h4>
+                        <p class="text-gray-500 text-sm">Powered</p>
+                    </div>
+                    <div class="text-center">
+                        <h4 class="text-2xl font-bold text-white">Free</h4>
+                        <p class="text-gray-500 text-sm">Forever</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE: AI BUILDER (FIXED) -->
+        <section id="ai-builder" class="page-section pt-24 px-6 h-screen">
+            <!-- WRAPPER FOR FLEX LAYOUT -->
+            <div class="flex flex-col h-full w-full">
+                
+                <!-- Step 1: Prompt Input -->
+                <div id="ai-step-prompt" class="max-w-4xl mx-auto w-full flex-1 flex flex-col justify-center items-center scale-in">
+                    <div class="text-center mb-8">
+                        <h2 class="text-5xl font-bold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-purple-400 to-pink-600">AI Website Builder</h2>
+                        <p class="text-gray-400 text-xl">Describe your dream website, and we'll code it for you.</p>
+                    </div>
+                    
+                    <div class="w-full glass-panel p-2 rounded-2xl flex shadow-2xl shadow-purple-900/20 border border-purple-500/30">
+                        <input type="text" id="ai-main-prompt" class="w-full bg-transparent border-none text-white text-lg px-6 py-4 focus:ring-0 outline-none placeholder-gray-500" placeholder="e.g. A portfolio for a photographer with a dark theme and gallery...">
+                        <button onclick="startAiGeneration()" class="bg-gradient-to-r from-purple-600 to-pink-600 hover:opacity-90 text-white px-8 rounded-xl font-bold transition transform hover:scale-105">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i> Generate
+                        </button>
+                    </div>
+                    <p class="mt-4 text-gray-500 text-sm"><i class="fa-solid fa-bolt text-yellow-400"></i> Create Website Without Coding</p>
+                </div>
+
+                <!-- Step 2: Workspace (Editor & Preview) -->
+                <div id="ai-step-workspace" class="hidden flex-col h-[calc(100vh-100px)] w-full max-w-7xl mx-auto pb-4 fade-in">
+                    <!-- Toolbar -->
+                    <div class="flex flex-wrap gap-4 justify-between items-center mb-4 bg-gray-900/80 p-4 rounded-xl border border-gray-700">
+                        <button onclick="resetAiBuilder()" class="text-gray-400 hover:text-white transition"><i class="fa-solid fa-arrow-left"></i> Back</button>
+                        
+                        <div class="flex-1 mx-4 flex gap-2">
+                            <input type="text" id="ai-edit-prompt" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-2 text-sm text-white focus:border-purple-500 outline-none" placeholder="Make the background blue...">
+                            <button onclick="editAiCode()" id="ai-edit-btn" class="bg-purple-600 hover:bg-purple-700 px-4 py-2 rounded-lg text-sm font-bold transition whitespace-nowrap">
+                                <i class="fa-solid fa-pen-to-square"></i> Fix/Edit
+                            </button>
+                        </div>
+
+                        <div class="flex gap-2">
+                            <button onclick="publishAiSite()" class="bg-green-600 hover:bg-green-700 px-6 py-2 rounded-lg font-bold text-white shadow-lg shadow-green-500/20 transition hover:scale-105">
+                                <i class="fa-solid fa-cloud-arrow-up"></i> Publish
+                            </button>
+                        </div>
+                    </div>
+
+
+                    <!-- Split View -->
+                    <div class="flex-1 flex flex-col md:flex-row gap-4 overflow-hidden">
+                        <!-- Editor -->
+                        <div class="w-full md:w-1/3 flex flex-col bg-gray-900 rounded-xl border border-gray-700 overflow-hidden">
+                            <div class="bg-gray-800 px-4 py-2 text-xs text-gray-400 font-mono border-b border-gray-700 flex justify-between">
+                                <span>index.html</span>
+                                <span id="ai-status" class="text-yellow-400 hidden"><i class="fa-solid fa-spinner fa-spin"></i> AI Writing...</span>
+                            </div>
+                            <textarea id="ai-code-editor" class="flex-1 w-full h-full p-4 code-editor resize-none focus:outline-none text-sm" spellcheck="false"></textarea>
+                        </div>
+                        
+                        <!-- Preview -->
+                        <div class="w-full md:w-2/3 bg-white rounded-xl overflow-hidden border border-gray-700 relative group">
+                            <div class="absolute top-2 right-2 z-10 opacity-0 group-hover:opacity-100 transition">
+                                <button onclick="refreshPreview()" class="bg-gray-800 text-white p-2 rounded shadow"><i class="fa-solid fa-rotate-right"></i></button>
+                            </div>
+                            <iframe id="ai-preview-frame" class="w-full h-full bg-white"></iframe>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- PAGE: UPLOAD (Enhanced for ZIP) -->
+        <section id="upload-page" class="page-section pt-32 px-6">
+            <div class="max-w-2xl mx-auto glass-panel rounded-2xl p-8 shadow-2xl relative scale-in">
+                <button onclick="router('dashboard')" class="absolute top-4 left-4 text-gray-400 hover:text-white transition"><i class="fa-solid fa-arrow-left"></i> Back</button>
+                <h2 id="upload-title" class="text-3xl font-bold text-center mb-2">Deploy Website</h2>
+                <p class="text-center text-gray-400 mb-8">Upload <code class="text-blue-400">index.html</code> or <code class="text-purple-400">project.zip</code></p>
+
+                <div class="border-2 border-dashed border-gray-600 rounded-xl p-10 text-center hover:border-blue-500 transition cursor-pointer bg-gray-900/50 group" id="drop-zone">
+                    <input type="file" id="fileInput" accept=".html,.zip" class="hidden">
+                    <div id="upload-ui" class="group-hover:scale-105 transition">
+                        <i class="fa-solid fa-cloud-bolt text-6xl text-gray-600 mb-4 group-hover:text-blue-500 transition"></i>
+                        <p class="text-xl">Drag & Drop or Click to Upload</p>
+                        <p class="text-xs text-gray-500 mt-2">Supports .HTML & .ZIP (Auto Unzip)</p>
+                    </div>
+                    <div id="file-info" class="hidden">
+                        <div id="file-icon-container"></div>
+                        <p class="text-lg font-bold mt-2" id="file-name">file.html</p>
+                        <p class="text-xs text-gray-400" id="file-size-info"></p>
+                        <button id="remove-file" class="text-red-400 text-sm mt-2 hover:underline">Remove</button>
+                    </div>
+                </div>
+
+                <div class="mt-6">
+                    <label class="flex items-center space-x-2 text-sm text-gray-400 mb-4 cursor-pointer">
+                        <input type="checkbox" id="cyber-check" class="form-checkbox text-blue-600 rounded">
+                        <span>Enable Cyber Security Scan (XSS & Malware Check)</span>
+                    </label>
+                    <button id="uploadBtn" class="w-full bg-blue-600 disabled:bg-gray-700 text-white font-bold py-4 rounded-xl transition shadow-lg hover:shadow-blue-500/40" disabled>
+                        Publish Website
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE: DASHBOARD -->
+        <section id="dashboard" class="page-section pt-24 px-6 pb-10">
+            <div class="max-w-6xl mx-auto">
+                <div class="flex justify-between items-center mb-8 fade-in">
+                    <div>
+                        <h2 class="text-3xl font-bold"><i class="fa-solid fa-layer-group text-blue-500"></i> My Websites</h2>
+                        <p class="text-gray-400 text-sm mt-1" id="welcome-msg">Welcome back!</p>
+                    </div>
+                    <button onclick="resetUploadMode()" class="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-lg text-sm font-bold shadow-lg hover:scale-105 transition">
+                        <i class="fa-solid fa-plus"></i> New Site
+                    </button>
+                </div>
+
+                <!-- Site List Container -->
+                <div id="dashboard-loader" class="text-center py-10 hidden">
+                    <div class="cyber-loader mx-auto mb-4"></div>
+                    <p>Fetching your digital assets...</p>
+                </div>
+                
+                <div id="sites-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Sites will be injected here via JS -->
+                </div>
+                
+                <div id="no-sites" class="hidden text-center py-20 glass-panel rounded-xl scale-in">
+                    <i class="fa-regular fa-folder-open text-6xl text-gray-600 mb-4"></i>
+                    <p class="text-xl text-gray-400">No websites found.</p>
+                    <button onclick="resetUploadMode()" class="mt-4 text-blue-400 hover:underline">Create your first site</button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- PAGE: ADMIN PANEL (NEWLY ADDED) -->
+        <section id="admin-panel" class="page-section pt-24 px-6 pb-10">
+            <div class="max-w-7xl mx-auto glass-panel rounded-2xl p-8 scale-in">
+                <h2 class="text-3xl font-bold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-red-400 to-yellow-600"><i class="fa-solid fa-user-shield"></i> Super Admin Panel</h2>
+                <p class="text-gray-400 mb-6">Manage all users and hosted websites across the platform.</p>
+                
+                <!-- Tabs -->
+                <div class="flex border-b border-gray-700 mb-6">
+                    <button id="admin-tab-sites" onclick="showAdminTab('sites')" class="px-4 py-2 text-white border-b-2 border-blue-500 font-bold transition">All Websites</button>
+                    <button id="admin-tab-users" onclick="showAdminTab('users')" class="px-4 py-2 text-gray-500 hover:text-white transition">All Users</button>
+                </div>
+                
+                <div id="admin-loader" class="text-center py-10 hidden">
+                    <div class="cyber-loader mx-auto mb-4"></div>
+                    <p>Fetching all platform data...</p>
+                </div>
+
+                <!-- Sites Table -->
+                <div id="admin-content-sites" class="admin-tab-content overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-700">
+                        <thead>
+                            <tr>
+                                <th class="px-4 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">ID</th>
+                                <th class="px-4 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Site Name</th>
+                                <th class="px-4 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Owner Email</th>
+                                <th class="px-4 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Created</th>
+                                <th class="px-4 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="admin-sites-tbody" class="divide-y divide-gray-800">
+                            <!-- Sites will be injected here -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Users Table -->
+                <div id="admin-content-users" class="admin-tab-content overflow-x-auto hidden">
+                    <table class="min-w-full divide-y divide-gray-700">
+                        <thead>
+                            <tr>
+                                <th class="px-4 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">UID</th>
+                                <th class="px-4 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Name</th>
+                                <th class="px-4 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Email</th>
+                                <th class="px-4 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Sites Count</th>
+                                <th class="px-4 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="admin-users-tbody" class="divide-y divide-gray-800">
+                            <!-- Users will be injected here -->
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </section>
+        <!-- END PAGE: ADMIN PANEL -->
+
+
+        <!-- PAGE: ACCOUNT SETTINGS (NEW) -->
+        <section id="settings" class="page-section pt-32 px-6">
+            <div class="max-w-xl mx-auto glass-panel rounded-2xl p-8 scale-in">
+                <button onclick="router('dashboard')" class="text-gray-400 hover:text-white mb-6 transition"><i class="fa-solid fa-arrow-left"></i> Back</button>
+                <h2 class="text-2xl font-bold mb-6 text-purple-400"><i class="fa-solid fa-user-gear"></i> Account Settings</h2>
+                
+                <div class="space-y-6">
+                    <div class="flex items-center gap-4 mb-6">
+                        <img id="settings-avatar" src="" class="w-16 h-16 rounded-full border-2 border-purple-500">
+                        <div>
+                            <p class="text-gray-400 text-sm">Email</p>
+                            <p id="settings-email" class="font-bold text-lg">user@example.com</p>
+                        </div>
+                    </div>
+
+                    <div class="group">
+                        <label class="block text-sm font-medium text-gray-400 mb-1">Full Name</label>
+                        <input type="text" id="settings-name" class="w-full bg-gray-900 border border-gray-700 rounded-lg p-3 text-white focus:border-purple-500 outline-none transition">
+                    </div>
+
+                    <button onclick="updateAccountSettings()" class="w-full bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 rounded-lg transition shadow-lg shadow-purple-500/30">
+                        Save Changes
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE: SEO SETTINGS -->
+        <section id="seo-page" class="page-section pt-32 px-6">
+            <div class="max-w-3xl mx-auto glass-panel rounded-2xl p-8 scale-in">
+                <button onclick="router('dashboard')" class="text-gray-400 hover:text-white mb-6 transition"><i class="fa-solid fa-arrow-left"></i> Back to Dashboard</button>
+                <h2 class="text-2xl font-bold mb-6 text-green-400"><i class="fa-solid fa-magnifying-glass-chart"></i> Advanced SEO Manager</h2>
+                
+                <input type="hidden" id="seo-web-id">
+                
+                <div class="space-y-4">
+                    <div class="group">
+                        <label class="block text-sm font-medium text-gray-400 mb-1">Website Title <span class="text-xs text-blue-400">(Auto-detected if empty)</span></label>
+                        <input type="text" id="seo-title" class="w-full bg-gray-900 border border-gray-700 rounded-lg p-3 text-white focus:border-blue-500 outline-none transition focus:ring-2 focus:ring-blue-500/20" placeholder="My Awesome Website">
+                    </div>
+                    <div class="group">
+                        <label class="block text-sm font-medium text-gray-400 mb-1">Meta Description</label>
+                        <textarea id="seo-desc" rows="3" class="w-full bg-gray-900 border border-gray-700 rounded-lg p-3 text-white focus:border-blue-500 outline-none transition focus:ring-2 focus:ring-blue-500/20" placeholder="A short description of your site for Google..."></textarea>
+                    </div>
+                    <div class="group">
+                        <label class="block text-sm font-medium text-gray-400 mb-1">Social Preview Image Link (OG:Image)</label>
+                        <div class="flex gap-2">
+                            <input type="url" id="seo-image" class="w-full bg-gray-900 border border-gray-700 rounded-lg p-3 text-white focus:border-blue-500 outline-none transition" placeholder="https://example.com/image.jpg">
+                            <button onclick="previewSeoImage()" class="bg-gray-700 px-4 rounded-lg hover:bg-gray-600"><i class="fa-solid fa-eye"></i></button>
+                        </div>
+                        <p class="text-xs text-gray-500 mt-1">Image URL for Facebook/WhatsApp/Twitter sharing and Web Search Preview</p>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-400 mb-1">Keywords</label>
+                        <input type="text" id="seo-keywords" class="w-full bg-gray-900 border border-gray-700 rounded-lg p-3 text-white focus:border-blue-500 outline-none transition" placeholder="portfolio, tech, blog">
+                    </div>
+                </div>
+
+                <div class="mt-8 pt-6 border-t border-gray-700 flex justify-between items-center">
+                    <p class="text-xs text-gray-500"><i class="fa-solid fa-shield-halved"></i> Live changes applied instantly.</p>
+                    <button onclick="saveSEOSettings()" class="bg-green-600 hover:bg-green-700 px-6 py-2 rounded-lg font-bold transition shadow-lg shadow-green-500/20 hover:scale-105">
+                        Save SEO Configuration
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE: LOGIN / SIGNUP -->
+        <section id="auth-page" class="page-section pt-32 px-6">
+            <div class="max-w-md mx-auto glass-panel rounded-2xl p-8 scale-in">
+                <h2 id="auth-title" class="text-3xl font-bold text-center mb-6">Welcome Back</h2>
+                
+                <button onclick="googleLogin()" class="w-full bg-white text-gray-900 font-bold py-3 rounded-lg mb-4 flex items-center justify-center gap-2 hover:bg-gray-100 transition hover:shadow-lg">
+                    <i class="fa-brands fa-google text-red-500"></i> Continue with Google
+                </button>
+
+                <div class="relative my-6 text-center">
+                    <div class="absolute inset-0 flex items-center"><div class="w-full border-t border-gray-700"></div></div>
+                    <span class="relative bg-gray-800 px-4 text-sm text-gray-400">OR</span>
+                </div>
+
+                <form id="auth-form" onsubmit="handleAuth(event)">
+                    <div class="space-y-4">
+                        <!-- Name Field (Visible only on Signup) -->
+                        <div id="name-field-container" class="hidden">
+                            <input type="text" id="auth-name" placeholder="Full Name" class="w-full bg-gray-900 border border-gray-700 rounded-lg p-3 text-white focus:border-blue-500 outline-none transition">
+                        </div>
+                        <input type="email" id="email" placeholder="Email Address" class="w-full bg-gray-900 border border-gray-700 rounded-lg p-3 text-white focus:border-blue-500 outline-none transition" required>
+                        <input type="password" id="password" placeholder="Password" class="w-full bg-gray-900 border border-gray-700 rounded-lg p-3 text-white focus:border-blue-500 outline-none transition" required>
+                    </div>
+                    <button type="submit" id="auth-action-btn" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-lg mt-6 transition shadow-lg hover:shadow-blue-500/30">
+                        Login
+                    </button>
+                </form>
+                
+                <p class="text-center mt-4 text-gray-400 text-sm">
+                    <span id="auth-toggle-text">Don't have an account?</span> 
+                    <button onclick="toggleAuthMode()" class="text-blue-400 hover:underline font-bold transition" id="auth-toggle-btn">Sign Up</button>
+                </p>
+            </div>
+        </section>
+
+        <!-- PAGE: FEATURES -->
+        <section id="features" class="page-section pt-24 px-6 pb-20">
+            <div class="max-w-7xl mx-auto fade-in">
+                <h2 class="text-4xl font-bold text-center mb-16">Platform Capabilities</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="p-6 bg-gray-800/50 rounded-xl border border-gray-700 hover:-translate-y-2 transition duration-300"><i class="fa-solid fa-wand-magic-sparkles text-3xl text-pink-500 mb-4"></i><h3 class="font-bold text-xl">AI Builder</h3><p class="text-sm text-gray-400">Generate complete sites from prompts.</p></div>
+                    <div class="p-6 bg-gray-800/50 rounded-xl border border-gray-700 hover:-translate-y-2 transition duration-300"><i class="fa-solid fa-file-zipper text-3xl text-yellow-400 mb-4"></i><h3 class="font-bold text-xl">Auto Unzip</h3><p class="text-sm text-gray-400">Upload ZIP & we bundle it instantly.</p></div>
+                    <div class="p-6 bg-gray-800/50 rounded-xl border border-gray-700 hover:-translate-y-2 transition duration-300"><i class="fa-solid fa-lock text-3xl text-green-400 mb-4"></i><h3 class="font-bold text-xl">Cyber Security</h3><p class="text-sm text-gray-400">Basic XSS protection & secure headers.</p></div>
+                    <div class="p-6 bg-gray-800/50 rounded-xl border border-gray-700 hover:-translate-y-2 transition duration-300"><i class="fa-solid fa-rocket text-3xl text-purple-400 mb-4"></i><h3 class="font-bold text-xl">Instant SEO</h3><p class="text-sm text-gray-400">Auto Title & Meta Image support.</p></div>
+                    <div class="p-6 bg-gray-800/50 rounded-xl border border-gray-700 hover:-translate-y-2 transition duration-300"><i class="fa-brands fa-google text-3xl text-red-400 mb-4"></i><h3 class="font-bold text-xl">Google Auth</h3><p class="text-sm text-gray-400">One-click secure login.</p></div>
+                    <div class="p-6 bg-gray-800/50 rounded-xl border border-gray-700 hover:-translate-y-2 transition duration-300"><i class="fa-solid fa-user-shield text-3xl text-blue-400 mb-4"></i><h3 class="font-bold text-xl">User Dashboard</h3><p class="text-sm text-gray-400">Manage all your sites in one place.</p></div>
+                    <div class="p-6 bg-gray-800/50 rounded-xl border border-gray-700 hover:-translate-y-2 transition duration-300"><i class="fa-solid fa-trash text-3xl text-red-500 mb-4"></i><h3 class="font-bold text-xl">Delete & Manage</h3><p class="text-sm text-gray-400">Full control to remove old sites.</p></div>
+                    <div class="p-6 bg-gray-800/50 rounded-xl border border-gray-700 hover:-translate-y-2 transition duration-300"><i class="fa-solid fa-bolt text-3xl text-orange-400 mb-4"></i><h3 class="font-bold text-xl">No Coding</h3><p class="text-sm text-gray-400"></p>Create Website without Coding</div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- HOSTED SITE LOADER (Full Screen Overlay) -->
+    <div id="site-loader" class="hidden fixed inset-0 bg-white z-[100] flex flex-col items-center justify-center">
+        <div class="cyber-loader mb-4 border-t-gray-800"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-8 mt-auto border-t border-gray-800">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-400">
+                &copy; 2026 <span class="font-bold text">Webhost</span>. 
+                Creator <span class="text-blue-500 font-bold">Tanjid Islam</span> by 
+                <a href="https://t.me/codelibraryofficial" target="_blank" style="color: #FFA500;" class="font-bold no-underline hover:opacity-80 transition">Code Library</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- LOGIC SCRIPTS -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+        import { getDatabase, ref, set, get, child, update, remove, query, orderByChild, equalTo } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-database.js";
+        import { getAuth, signInWithPopup, GoogleAuthProvider, createUserWithEmailAndPassword, signInWithEmailAndPassword, onAuthStateChanged, signOut, updateProfile } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js";
+
+        // Firebase Config
+        const firebaseConfig = {
+            apiKey: "AIzaSyBPZjjC18PNrIA8a_CSJj5t8nWomod0RwY",
+            authDomain: "webhost-b78a9.firebaseapp.com",
+            databaseURL: "https://webhost-b78a9-default-rtdb.firebaseio.com",
+            projectId: "webhost-b78a9",
+            storageBucket: "webhost-b78a9.firebasestorage.app",
+            messagingSenderId: "630838010442",
+            appId: "1:630838010442:web:21223895affc08a2bd3cb3"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const db = getDatabase(app);
+        const auth = getAuth(app);
+        const provider = new GoogleAuthProvider();
+
+        let currentUser = null;
+        let isSignup = false;
+        let editingSiteId = null;
+        let processedContent = null; // Stores final HTML content
+        let aiGeneratedContent = "";
+
+        // Utility to map UID to User Data for Admin Panel
+        let allUsers = {};
+
+        // --- 1. ROUTING SYSTEM (SPA) ---
+        window.router = function(pageId) {
+            document.querySelectorAll('.page-section').forEach(el => el.classList.remove('active'));
+            const page = document.getElementById(pageId === 'login' || pageId === 'signup' ? 'auth-page' : pageId);
+            
+            if(page) {
+                page.classList.add('active');
+                page.classList.remove('fade-in');
+                void page.offsetWidth; 
+                page.classList.add('fade-in');
+            }
+            
+            if(pageId === 'login') { isSignup = false; updateAuthUI(); }
+            if(pageId === 'signup') { isSignup = true; updateAuthUI(); }
+            
+            if(pageId === 'dashboard') {
+                if(!currentUser) { router('login'); return; }
+                loadUserSites();
+            }
+
+            if(pageId === 'settings') {
+                if(!currentUser) { router('login'); return; }
+                loadSettings();
+            }
+
+            if(pageId === 'ai-builder') {
+                resetAiBuilder();
+            }
+
+            // NEW ADMIN PANEL ROUTE
+            if(pageId === 'admin-panel') {
+                loadAdminData();
+            }
+        }
+
+        // --- 2. HOSTING LOGIC (VIEWING) ---
+        const urlParams = new URLSearchParams(window.location.search);
+        const webId = urlParams.get('web');
+
+        if (webId) {
+            renderWebsite(webId);
+        }
+
+        async function renderWebsite(id) {
+            document.getElementById('main-app').style.display = 'none';
+            document.getElementById('site-loader').classList.remove('hidden');
+            document.getElementById('site-loader').style.display = 'flex';
+
+            try {
+                const snapshot = await get(child(ref(db), `websites/${id}`));
+                if (snapshot.exists()) {
+                    const data = snapshot.val();
+                    let content = data.content;
+
+                    // SMART SEO INJECTION
+                    const parser = new DOMParser();
+                    const doc = parser.parseFromString(content, 'text/html');
+                    
+                    if (data.seo) {
+                        if(data.seo.title && data.seo.title.trim() !== "") doc.title = data.seo.title;
+                        if(data.seo.desc && data.seo.desc.trim() !== "") {
+                            let metaDesc = doc.querySelector('meta[name="description"]');
+                            if (!metaDesc) {
+                                metaDesc = doc.createElement('meta');
+                                metaDesc.name = "description";
+                                doc.head.appendChild(metaDesc);
+                            }
+                            metaDesc.content = data.seo.desc;
+                        }
+                        if(data.seo.image && data.seo.image.trim() !== "") {
+                             let metaImg = doc.querySelector('meta[property="og:image"]');
+                             if (!metaImg) {
+                                 metaImg = doc.createElement('meta');
+                                 metaImg.setAttribute('property', 'og:image');
+                                 doc.head.appendChild(metaImg);
+                             }
+                             metaImg.content = data.seo.image;
+                        }
+                    }
+
+                    content = doc.documentElement.outerHTML;
+
+                    document.open();
+                    document.write(content);
+                    document.close();
+                } else {
+                    document.getElementById('site-loader').innerHTML = `<h1 class="text-3xl text-red-500">404 - Site Not Found</h1><a href="/" class="text-blue-500 mt-4 underline">Go Home</a>`;
+                }
+            } catch (error) {
+                console.error(error);
+                document.getElementById('site-loader').innerHTML = `<h1 class="text-3xl text-red-500">Error Loading Site</h1>`;
+            }
+        }
+
+        // --- 3. AUTHENTICATION SYSTEM (Updated for Name) ---
+        onAuthStateChanged(auth, async (user) => {
+            currentUser = user;
+            const authBtns = document.getElementById('auth-buttons');
+            const userMenu = document.getElementById('user-menu');
+            
+            if (user) {
+                authBtns.classList.add('hidden');
+                userMenu.classList.remove('hidden');
+                userMenu.classList.add('flex');
+                document.getElementById('user-avatar').src = user.photoURL || `https://ui-avatars.com/api/?name=${user.displayName || 'User'}`;
+                
+                // Welcome Message with Name
+                const welcomeMsg = document.getElementById('welcome-msg');
+                if(welcomeMsg) welcomeMsg.innerText = `Welcome back, ${user.displayName || 'Creator'}!`;
+
+                // Sync User to DB if missing
+                const userRef = ref(db, 'users/' + user.uid);
+                const snapshot = await get(userRef);
+                if(!snapshot.exists()) {
+                    update(userRef, {
+                        email: user.email,
+                        name: user.displayName || "Anonymous",
+                        uid: user.uid
+                    });
+                }
+            } else {
+                authBtns.classList.remove('hidden');
+                userMenu.classList.add('hidden');
+                userMenu.classList.remove('flex');
+            }
+        });
+
+        window.googleLogin = () => {
+            signInWithPopup(auth, provider).then((result) => {
+                const user = result.user;
+                // Save google user to DB
+                update(ref(db, 'users/' + user.uid), {
+                    email: user.email,
+                    name: user.displayName,
+                    uid: user.uid
+                });
+                router('dashboard');
+                const Toast = Swal.mixin({ toast: true, position: 'top-end', showConfirmButton: false, timer: 3000 });
+                Toast.fire({ icon: 'success', title: 'Logged in successfully' });
+            }).catch(err => Swal.fire('Error', err.message, 'error'));
+        };
+
+        window.handleAuth = (e) => {
+            e.preventDefault();
+            const email = document.getElementById('email').value;
+            const pass = document.getElementById('password').value;
+            const name = document.getElementById('auth-name').value; // Get Name
+
+            if (isSignup) {
+                if(!name) return Swal.fire('Error', 'Please enter your name.', 'error');
+                
+                createUserWithEmailAndPassword(auth, email, pass)
+                    .then((userCredential) => { 
+                        const user = userCredential.user;
+                        // Update Profile with Name
+                        updateProfile(user, { displayName: name }).then(() => {
+                            // Save to Realtime Database
+                            set(ref(db, 'users/' + user.uid), {
+                                name: name,
+                                email: email,
+                                uid: user.uid
+                            });
+                            Swal.fire('Welcome!', `Account created for ${name}.`, 'success'); 
+                            router('dashboard');
+                        });
+                    })
+                    .catch(err => Swal.fire('Error', err.message, 'error'));
+            } else {
+                signInWithEmailAndPassword(auth, email, pass)
+                    .then(() => { 
+                        const Toast = Swal.mixin({ toast: true, position: 'top-end', showConfirmButton: false, timer: 3000 });
+                        Toast.fire({ icon: 'success', title: 'Logged in successfully' });
+                        router('dashboard'); 
+                    })
+                    .catch(err => Swal.fire('Error', err.message, 'error'));
+            }
+        };
+
+        window.logoutUser = () => {
+            signOut(auth).then(() => {
+                router('home');
+                Swal.fire('Logged Out', 'See you soon!', 'info');
+            });
+        };
+
+        window.toggleAuthMode = () => {
+            isSignup = !isSignup;
+            updateAuthUI();
+        }
+
+        function updateAuthUI() {
+            document.getElementById('auth-title').innerText = isSignup ? 'Create Account' : 'Welcome Back';
+            document.getElementById('auth-action-btn').innerText = isSignup ? 'Sign Up' : 'Login';
+            document.getElementById('auth-toggle-text').innerText = isSignup ? 'Already have an account?' : "Don't have an account?";
+            document.getElementById('auth-toggle-btn').innerText = isSignup ? 'Login' : 'Sign Up';
+            
+            // Toggle Name Field
+            const nameField = document.getElementById('name-field-container');
+            if(isSignup) {
+                nameField.classList.remove('hidden');
+                document.getElementById('auth-name').required = true;
+            } else {
+                nameField.classList.add('hidden');
+                document.getElementById('auth-name').required = false;
+            }
+        }
+
+        window.checkAuthAndUpload = () => {
+            if(currentUser) {
+                resetUploadMode();
+            } else {
+                Swal.fire({
+                    title: 'Login Required',
+                    text: 'You must be logged in to host and manage websites.',
+                    icon: 'warning',
+                    showCancelButton: true,
+                    confirmButtonText: 'Login / Sign Up'
+                }).then((result) => {
+                    if (result.isConfirmed) router('login');
+                });
+            }
+        }
+
+        // --- 4. ACCOUNT SETTINGS (NEW) ---
+        window.loadSettings = () => {
+            if(!currentUser) return;
+            document.getElementById('settings-email').innerText = currentUser.email;
+            document.getElementById('settings-name').value = currentUser.displayName || "";
+            document.getElementById('settings-avatar').src = currentUser.photoURL || `https://ui-avatars.com/api/?name=${currentUser.displayName || 'User'}`;
+        }
+
+        window.updateAccountSettings = () => {
+            const newName = document.getElementById('settings-name').value;
+            if(!newName) return Swal.fire('Error', 'Name cannot be empty', 'error');
+
+            updateProfile(currentUser, { displayName: newName }).then(() => {
+                update(ref(db, 'users/' + currentUser.uid), { name: newName });
+                document.getElementById('user-avatar').src = `https://ui-avatars.com/api/?name=${newName}`;
+                Swal.fire('Success', 'Profile updated!', 'success');
+            }).catch(err => Swal.fire('Error', err.message, 'error'));
+        }
+
+
+        // --- 5. AI BUILDER LOGIC (NEW & INTEGRATED) ---
+        const codeEditor = document.getElementById('ai-code-editor');
+        const previewFrame = document.getElementById('ai-preview-frame');
+        
+        // Listen for typing in editor to update preview (Debounced)
+        let timeout;
+        codeEditor.addEventListener('input', () => {
+            clearTimeout(timeout);
+            timeout = setTimeout(() => {
+                refreshPreview();
+            }, 1000);
+        });
+
+        window.resetAiBuilder = () => {
+            document.getElementById('ai-step-prompt').classList.remove('hidden');
+            document.getElementById('ai-step-workspace').classList.add('hidden');
+            document.getElementById('ai-step-workspace').classList.remove('flex');
+            document.getElementById('ai-main-prompt').value = "";
+            codeEditor.value = "";
+        }
+
+        window.startAiGeneration = async () => {
+            const prompt = document.getElementById('ai-main-prompt').value;
+            if(!prompt) return Swal.fire('Input Required', 'Please describe your website first.', 'warning');
+            
+            // UI Transition
+            document.getElementById('ai-step-prompt').classList.add('hidden');
+            document.getElementById('ai-step-workspace').classList.remove('hidden');
+            document.getElementById('ai-step-workspace').classList.add('flex');
+            
+            // System Prompt
+            const systemPrompt = `Act as an expert Senior Full-Stack Developer. Create a comprehensive, production-grade, and visually stunning single-file web application based on this request: "${prompt}". The application must feature high-end professional UI/UX design, using advanced CSS3 (including custom properties, complex animations, and modern layout techniques) and robust, scalable ES6+ JavaScript with efficient state management. Ensure the code is modular, semantic, fully responsive for all device sizes, and includes interactive elements, sophisticated components, and polished aesthetics. Use CDNs for premium Google Fonts and Lucide or FontAwesome icons to enhance the look. The output must be a single, self-contained index.html file. Provide ONLY the raw code inside a single \`\`\`html block with no extra text, introduction, or explanation.`;
+
+            await handleAiRequest(systemPrompt);
+        }
+
+        window.editAiCode = async () => {
+            const editPromptText = document.getElementById("ai-edit-prompt").value.trim();
+            const currentCode = codeEditor.value;
+            if (!editPromptText) return Swal.fire('Input Required', 'Tell AI what to change.', 'warning');
+            if (!currentCode) return;
+
+            const systemPrompt = `Act as an Elite Full-Stack Engineer. Your task is to comprehensively edit and enhance the provided HTML code according to this specific request: "${editPromptText}". Beyond just applying the requested changes, you must refactor the code to ensure superior UI/UX design, modern CSS styling (using high-end animations and responsiveness), and highly efficient, clean ES6+ JavaScript logic. Maintain absolute code integrity, improve accessibility (A11Y), and use premium CDNs for fonts/icons where applicable. Output the entire updated, production-ready source code as a single, self-contained index.html file. Provide ONLY the raw HTML code inside a single \`\`\`html block with no preamble, explanations, or closing remarks.\n\nFull code to edit:\n\`\`\`html\n${currentCode}\n\`\`\``;
+
+            await handleAiRequest(systemPrompt);
+        }
+
+        async function handleAiRequest(systemPrompt) {
+            const statusIndicator = document.getElementById('ai-status');
+            statusIndicator.classList.remove('hidden');
+            codeEditor.classList.add('opacity-50');
+            
+            try {
+                const res = await fetch(`https://text.pollinations.ai/${encodeURIComponent(systemPrompt)}`);
+                if (!res.ok) throw new Error(`HTTP error! Status: ${res.status}`);
+                
+                const text = await res.text();
+                // Extract HTML
+                const match = text.match(/```html([\s\S]*?)```/i);
+                const clean = match ? match[1].trim() : text;
+
+                // Typewriter Effect
+                await typeCode(clean);
+                
+            } catch (e) {
+                Swal.fire('AI Error', 'Failed to generate code. Please try again.', 'error');
+                console.error(e);
+            } finally {
+                statusIndicator.classList.add('hidden');
+                codeEditor.classList.remove('opacity-50');
+            }
+        }
+
+        async function typeCode(code) {
+            codeEditor.value = "";
+            const lines = code.split('\n');
+            let i = 0;
+            
+            // Fast typing
+            return new Promise((resolve) => {
+                const interval = setInterval(() => {
+                    if (i >= code.length) {
+                        clearInterval(interval);
+                        refreshPreview();
+                        resolve();
+                    } else {
+                        // Batch typing for speed
+                        codeEditor.value += code.substring(i, i+5); 
+                        codeEditor.scrollTop = codeEditor.scrollHeight;
+                        i+=5;
+                    }
+                }, 1);
+            });
+        }
+
+        window.refreshPreview = () => {
+            const content = codeEditor.value;
+            const doc = previewFrame.contentWindow.document;
+            doc.open();
+            doc.write(content);
+            doc.close();
+            aiGeneratedContent = content; // Store for publishing
+        }
+
+        window.publishAiSite = async () => {
+            if(!currentUser) return Swal.fire('Login Required', 'Please login to save your AI site.', 'warning');
+            if(!aiGeneratedContent || aiGeneratedContent.length < 10) return Swal.fire('Empty', 'Generate a site first.', 'warning');
+
+            // Confirm
+            const { value: siteName } = await Swal.fire({
+                title: 'Publish AI Website',
+                input: 'text',
+                inputLabel: 'Give your site a name (for reference)',
+                inputValue: 'My AI Site',
+                showCancelButton: true,
+                confirmButtonText: 'Publish Now'
+            });
+
+            if (siteName) {
+                const webId = Math.floor(10000 + Math.random() * 90000).toString();
+                
+                // Auto SEO Title
+                const parser = new DOMParser();
+                const tempDoc = parser.parseFromString(aiGeneratedContent, 'text/html');
+                const autoTitle = tempDoc.title || siteName;
+
+                await set(ref(db, 'websites/' + webId), {
+                    content: aiGeneratedContent,
+                    owner: currentUser.uid,
+                    fileName: siteName + " (AI Generated)",
+                    created_at: new Date().toISOString(),
+                    views: 0,
+                    seo: { 
+                        title: autoTitle, 
+                        desc: "Created with Webhost AI Builder", 
+                        image: "" 
+                    } 
+                });
+
+                const link = `${window.location.origin}/?web=${webId}`;
+                Swal.fire({
+                    title: 'AI Site Deployed!',
+                    html: `
+                        <p class="mb-4">Your site is live!</p>
+                        <input value="${link}" class="swal2-input text-center" readonly> 
+                        <div class="mt-4 flex justify-center gap-2">
+                            <a href="${link}" target="_blank" class="bg-blue-600 text-white px-4 py-2 rounded font-bold">Visit Site</a>
+                        </div>
+                    `,
+                    icon: 'success'
+                });
+                router('dashboard');
+            }
+        }
+
+
+        // --- 6. UPLOAD LOGIC (Existing - ZIP & HTML) ---
+        const fileInput = document.getElementById('fileInput');
+        const uploadBtn = document.getElementById('uploadBtn');
+        let selectedFile = null;
+
+        document.getElementById('drop-zone').addEventListener('click', () => fileInput.click());
+        document.getElementById('remove-file').addEventListener('click', (e) => {
+            e.stopPropagation();
+            resetFileUI();
+        });
+
+        function resetFileUI() {
+            fileInput.value = '';
+            selectedFile = null;
+            processedContent = null;
+            document.getElementById('upload-ui').classList.remove('hidden');
+            document.getElementById('file-info').classList.add('hidden');
+            uploadBtn.disabled = true;
+        }
+
+        // ZIP & FILE PROCESSING
+        fileInput.addEventListener('change', async (e) => {
+            const file = e.target.files[0];
+            if (!file) return;
+
+            const ext = file.name.split('.').pop().toLowerCase();
+            if (ext !== "html" && ext !== "zip") {
+                return Swal.fire('Error', 'Only .html and .zip files are supported!', 'error');
+            }
+
+            selectedFile = file;
+            
+            document.getElementById('upload-ui').classList.add('hidden');
+            document.getElementById('file-info').classList.remove('hidden');
+            document.getElementById('file-name').textContent = file.name;
+            document.getElementById('file-size-info').textContent = (file.size / 1024).toFixed(2) + " KB";
+            
+            const iconContainer = document.getElementById('file-icon-container');
+            if(ext === 'zip') {
+                iconContainer.innerHTML = '<i class="fa-solid fa-file-zipper text-5xl text-yellow-500 mb-4 animate-bounce"></i>';
+                await processZipFile(file);
+            } else {
+                iconContainer.innerHTML = '<i class="fa-solid fa-file-code text-5xl text-blue-500 mb-4"></i>';
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    processedContent = e.target.result;
+                    uploadBtn.disabled = false;
+                };
+                reader.readAsText(file);
+            }
+        });
+
+        async function processZipFile(file) {
+            uploadBtn.innerText = "Processing ZIP...";
+            uploadBtn.disabled = true;
+            
+            try {
+                const zip = await JSZip.loadAsync(file);
+                let indexFile = null;
+                zip.forEach((relativePath, zipEntry) => {
+                    if (relativePath.endsWith("index.html")) indexFile = zipEntry;
+                });
+
+                if (!indexFile) {
+                    resetFileUI();
+                    return Swal.fire('Error', 'ZIP must contain an index.html file!', 'error');
+                }
+
+                let htmlContent = await indexFile.async("string");
+                const parser = new DOMParser();
+                const doc = parser.parseFromString(htmlContent, 'text/html');
+
+                const getBase64 = async (filename) => {
+                    let match = zip.file(filename) || zip.file(filename.replace(/^\.\//, ""));
+                    if(match) return await match.async("base64");
+                    return null;
+                };
+
+                const getText = async (filename) => {
+                    let match = zip.file(filename) || zip.file(filename.replace(/^\.\//, ""));
+                    if(match) return await match.async("string");
+                    return null;
+                };
+
+                const links = Array.from(doc.querySelectorAll('link[rel="stylesheet"]'));
+                for (const link of links) {
+                    const href = link.getAttribute('href');
+                    if (href && !href.startsWith('http')) {
+                        const cssData = await getText(href);
+                        if (cssData) {
+                            const style = doc.createElement('style');
+                            style.textContent = cssData;
+                            link.replaceWith(style);
+                        }
+                    }
+                }
+
+                const scripts = Array.from(doc.querySelectorAll('script[src]'));
+                for (const script of scripts) {
+                    const src = script.getAttribute('src');
+                    if (src && !src.startsWith('http')) {
+                        const jsData = await getText(src);
+                        if (jsData) {
+                            script.removeAttribute('src');
+                            script.textContent = jsData;
+                        }
+                    }
+                }
+
+                const images = Array.from(doc.querySelectorAll('img'));
+                for (const img of images) {
+                    const src = img.getAttribute('src');
+                    if (src && !src.startsWith('http') && !src.startsWith('data:')) {
+                        const ext = src.split('.').pop().toLowerCase();
+                        const mimeType = ext === 'svg' ? 'image/svg+xml' : `image/${ext}`;
+                        const base64 = await getBase64(src);
+                        if (base64) {
+                            img.setAttribute('src', `data:${mimeType};base64,${base64}`);
+                        }
+                    }
+                }
+
+                processedContent = doc.documentElement.outerHTML;
+                uploadBtn.disabled = false;
+                uploadBtn.innerText = "Publish Bundled Website";
+                Swal.fire({
+                    icon: 'success',
+                    title: 'ZIP Unzipped & Bundled!',
+                    text: 'All assets have been merged into a single file.',
+                    timer: 2000
+                });
+
+            } catch (err) {
+                console.error(err);
+                resetFileUI();
+                Swal.fire('Error', 'Failed to process ZIP file: ' + err.message, 'error');
+            }
+        }
+
+        window.prepareUpdate = (id) => {
+            editingSiteId = id;
+            document.getElementById('upload-title').innerText = "Update Existing Website";
+            document.getElementById('uploadBtn').innerText = "Update & Publish";
+            router('upload-page');
+        };
+
+        window.resetUploadMode = () => {
+            editingSiteId = null;
+            document.getElementById('upload-title').innerText = "Deploy Website";
+            document.getElementById('uploadBtn').innerText = "Publish Website";
+            resetFileUI();
+            router('upload-page');
+        };
+
+        uploadBtn.addEventListener('click', async () => {
+            if (!currentUser) return Swal.fire('Error', 'Please login', 'error');
+            if (!processedContent) return Swal.fire('Error', 'No content ready', 'error');
+            
+            const cyberCheck = document.getElementById('cyber-check').checked;
+            if(cyberCheck) {
+                if(processedContent.includes('<script>') && processedContent.includes('alert(')) {
+                    await Swal.fire('Security Warning', 'Suspicious script detected. Proceeding with caution.', 'warning');
+                }
+            }
+
+            const parser = new DOMParser();
+            const tempDoc = parser.parseFromString(processedContent, 'text/html');
+            const autoTitle = tempDoc.title || selectedFile.name;
+
+            if (editingSiteId) {
+                uploadBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Updating...';
+                try {
+                    await update(ref(db, 'websites/' + editingSiteId), {
+                        content: processedContent,
+                        fileName: selectedFile.name,
+                        updated_at: new Date().toISOString()
+                    });
+                    
+                    Swal.fire('Success', 'Website updated successfully!', 'success');
+                    editingSiteId = null;
+                    router('dashboard');
+                } catch(err) {
+                    Swal.fire('Error', err.message, 'error');
+                }
+            } else {
+                const webId = Math.floor(10000 + Math.random() * 90000).toString();
+                uploadBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Hosting...';
+                
+                await set(ref(db, 'websites/' + webId), {
+                    content: processedContent,
+                    owner: currentUser.uid,
+                    fileName: selectedFile.name,
+                    created_at: new Date().toISOString(),
+                    views: 0,
+                    seo: { 
+                        title: autoTitle, 
+                        desc: "Hosted on Webhost Free", 
+                        image: "" 
+                    } 
+                });
+
+                const link = `${window.location.origin}/?web=${webId}`;
+                Swal.fire({
+                    title: 'Deployed Successfully!',
+                    html: `
+                        <p class="mb-4">Your site is live!</p>
+                        <input value="${link}" class="swal2-input text-center" readonly> 
+                        <div class="mt-4 flex justify-center gap-2">
+                            <a href="${link}" target="_blank" class="bg-blue-600 text-white px-4 py-2 rounded font-bold">Visit Site</a>
+                            <button onclick="navigator.clipboard.writeText('${link}')" class="bg-gray-600 text-white px-4 py-2 rounded">Copy</button>
+                        </div>
+                    `,
+                    icon: 'success'
+                });
+                router('dashboard');
+            }
+            
+            uploadBtn.innerHTML = 'Publish Website';
+        });
+
+        // --- 7. DASHBOARD LOGIC ---
+        window.loadUserSites = async () => {
+            const grid = document.getElementById('sites-grid');
+            const loader = document.getElementById('dashboard-loader');
+            const noSites = document.getElementById('no-sites');
+            
+            grid.innerHTML = '';
+            loader.classList.remove('hidden');
+            noSites.classList.add('hidden');
+
+            const snapshot = await get(ref(db, 'websites'));
+            loader.classList.add('hidden');
+            
+            let hasSites = false;
+            if (snapshot.exists()) {
+                snapshot.forEach((childSnapshot) => {
+                    const data = childSnapshot.val();
+                    if (data.owner === currentUser.uid) {
+                        hasSites = true;
+                        const id = childSnapshot.key;
+                        const dateOptions = { year: 'numeric', month: 'long', day: 'numeric' };
+                        const formattedDate = new Date(data.created_at).toLocaleDateString('en-US', dateOptions);
+                        const link = `${window.location.origin}/?web=${id}`;
+                        const displayTitle = (data.seo && data.seo.title) ? data.seo.title : (data.fileName || 'Untitled Site');
+                        
+                        const card = document.createElement('div');
+                        card.className = "bg-gray-800 border border-gray-700 rounded-xl p-6 hover:border-blue-500 transition relative group hover:-translate-y-1 duration-300";
+                        
+                        card.innerHTML = `
+                            <div class="flex justify-between items-start mb-4">
+                                <div>
+                                    <h3 class="font-bold text-lg text-white truncate w-40">${displayTitle}</h3>
+                                    <div class="text-xs text-gray-500 mt-1 space-y-1">
+                                        <p>ID: ${id}</p>
+                                        <p><i class="fa-regular fa-calendar text-blue-400"></i> ${formattedDate}</p>
+                                    </div>
+                                </div>
+                                <span class="bg-green-900/50 text-green-400 text-xs px-2 py-1 rounded border border-green-700 animate-pulse">Live</span>
+                            </div>
+                            <div class="grid grid-cols-2 gap-2 mt-4">
+                                <a href="${link}" target="_blank" class="bg-blue-600 hover:bg-blue-700 text-center py-2 rounded text-sm font-bold text-white transition"><i class="fa-solid fa-eye"></i> View</a>
+                                <button onclick="prepareUpdate('${id}')" class="bg-purple-600 hover:bg-purple-700 py-2 rounded text-sm text-white transition"><i class="fa-solid fa-cloud-arrow-up"></i> Update</button>
+                                <button onclick="openSEOSettings('${id}')" class="bg-gray-700 hover:bg-gray-600 py-2 rounded text-sm text-white transition"><i class="fa-solid fa-gear"></i> SEO</button>
+                                <button onclick="deleteSite('${id}')" class="bg-red-900/30 text-red-400 hover:bg-red-900 hover:text-white rounded text-sm transition"><i class="fa-solid fa-trash"></i></button>
+                            </div>
+                        `;
+                        grid.appendChild(card);
+                    }
+                });
+            }
+
+            if(!hasSites) noSites.classList.remove('hidden');
+        };
+
+        window.deleteSite = (id) => {
+            Swal.fire({
+                title: 'Are you sure?',
+                text: "You won't be able to revert this!",
+                icon: 'warning',
+                showCancelButton: true,
+                confirmButtonColor: '#d33',
+                confirmButtonText: 'Yes, delete it!'
+            }).then((result) => {
+                if (result.isConfirmed) {
+                    remove(ref(db, `websites/${id}`)).then(() => {
+                        loadUserSites();
+                        Swal.fire('Deleted!', 'Your file has been deleted.', 'success');
+                    });
+                }
+            })
+        };
+
+        // --- 8. SEO MANAGER ---
+        window.openSEOSettings = async (id) => {
+            router('seo-page');
+            document.getElementById('seo-web-id').value = id;
+            document.getElementById('seo-title').value = "Loading...";
+            
+            const snapshot = await get(child(ref(db), `websites/${id}`));
+            if(snapshot.exists()) {
+                const data = snapshot.val();
+                const parser = new DOMParser();
+                const doc = parser.parseFromString(data.content, 'text/html');
+                const htmlTitle = doc.title || "";
+                
+                document.getElementById('seo-title').value = data.seo?.title || "";
+                document.getElementById('seo-title').placeholder = htmlTitle ? `Detected: ${htmlTitle}` : "Enter Website Title";
+                document.getElementById('seo-desc').value = data.seo?.desc || "";
+                document.getElementById('seo-image').value = data.seo?.image || "";
+                document.getElementById('seo-keywords').value = data.seo?.keywords || "";
+            }
+        };
+
+        window.previewSeoImage = () => {
+            const url = document.getElementById('seo-image').value;
+            if(url) {
+                Swal.fire({
+                    imageUrl: url,
+                    imageHeight: 200,
+                    title: 'Image Preview',
+                    text: 'This image will appear when shared on social media.'
+                });
+            } else {
+                Swal.fire('No URL', 'Please enter an image URL first.', 'info');
+            }
+        }
+
+
+    // SEO Settings Save Function (আপনার দেওয়া ফাংশনটি ঠিক আছে)
+    window.saveSEOSettings = () => {
+        const id = document.getElementById('seo-web-id').value;
+        const title = document.getElementById('seo-title').value;
+        const desc = document.getElementById('seo-desc').value;
+        const keywords = document.getElementById('seo-keywords').value;
+        const image = document.getElementById('seo-image').value;
+
+        // Firebase Update
+        // বি:দ্র: update, ref, db, Swal ফাংশনগুলো যেন উপরে ইমপোর্ট করা থাকে
+        if (typeof update !== 'undefined' && typeof ref !== 'undefined' && typeof db !== 'undefined') {
+            update(ref(db, `websites/${id}/seo`), {
+                title, desc, keywords, image
+            }).then(() => {
+                Swal.fire('Updated', 'SEO Settings saved successfully! Changes apply instantly.', 'success');
+            }).catch((error) => {
+                console.error(error);
+                Swal.fire('Error', 'Failed to save settings.', 'error');
+            });
+        } else {
+            console.error("Firebase functions not loaded yet.");
+        }
+    };
+    
+    // --- 9. ADMIN PANEL LOGIC (NEWLY ADDED) ---
+    window.loadAdminData = async () => {
+        document.getElementById('admin-loader').classList.remove('hidden');
+        document.getElementById('admin-sites-tbody').innerHTML = '';
+        document.getElementById('admin-users-tbody').innerHTML = '';
+
+        try {
+            // 1. Fetch All Users
+            const usersSnapshot = await get(ref(db, 'users'));
+            allUsers = {}; // Reset user map
+            let userSitesCount = {};
+
+            if(usersSnapshot.exists()) {
+                usersSnapshot.forEach(child => {
+                    allUsers[child.key] = child.val();
+                    userSitesCount[child.key] = 0; // Initialize site count
+                });
+            }
+
+            // 2. Fetch All Websites
+            const sitesSnapshot = await get(ref(db, 'websites'));
+            const sitesTbody = document.getElementById('admin-sites-tbody');
+            
+            if (sitesSnapshot.exists()) {
+                sitesSnapshot.forEach((childSnapshot) => {
+                    const data = childSnapshot.val();
+                    const id = childSnapshot.key;
+                    const owner = data.owner;
+                    const ownerEmail = allUsers[owner] ? allUsers[owner].email : 'N/A (Deleted User)';
+                    const siteName = (data.seo && data.seo.title) ? data.seo.title : (data.fileName || 'Untitled');
+                    const link = `${window.location.origin}/?web=${id}`;
+                    const formattedDate = new Date(data.created_at).toLocaleDateString();
+
+                    if(userSitesCount[owner] !== undefined) userSitesCount[owner]++;
+                    
+                    sitesTbody.innerHTML += `
+                        <tr class="hover:bg-gray-800 transition">
+                            <td class="px-4 py-3 whitespace-nowrap text-xs font-mono text-gray-400">${id}</td>
+                            <td class="px-4 py-3 whitespace-nowrap text-sm font-medium text-white truncate max-w-xs">${siteName}</td>
+                            <td class="px-4 py-3 whitespace-nowrap text-sm text-blue-400">${ownerEmail}</td>
+                            <td class="px-4 py-3 whitespace-nowrap text-sm text-gray-400">${formattedDate}</td>
+                            <td class="px-4 py-3 whitespace-nowrap text-left text-sm font-medium">
+                                <a href="${link}" target="_blank" class="text-green-400 hover:text-green-300 mr-2"><i class="fa-solid fa-up-right-from-square"></i> View</a>
+                                <button onclick="downloadSiteAdmin('${id}', '${siteName.replace(/'/g, "\\'")}')" class="text-yellow-400 hover:text-yellow-300 mr-2"><i class="fa-solid fa-download"></i> Download</button>
+                                <button onclick="deleteSiteAdmin('${id}', '${siteName.replace(/'/g, "\\'")}')" class="text-red-400 hover:text-red-300"><i class="fa-solid fa-trash"></i> Delete</button>
+                            </td>
+                        </tr>
+                    `;
+                });
+            }
+
+            // 3. Populate Users Table
+            const usersTbody = document.getElementById('admin-users-tbody');
+            for (const uid in allUsers) {
+                const user = allUsers[uid];
+                const sites = userSitesCount[uid] || 0;
+                usersTbody.innerHTML += `
+                    <tr class="hover:bg-gray-800 transition">
+                        <td class="px-4 py-3 whitespace-nowrap text-xs font-mono text-gray-400 truncate w-24">${uid}</td>
+                        <td class="px-4 py-3 whitespace-nowrap text-sm font-medium text-white">${user.name}</td>
+                        <td class="px-4 py-3 whitespace-nowrap text-sm text-blue-400">${user.email}</td>
+                        <td class="px-4 py-3 whitespace-nowrap text-sm text-yellow-400">${sites}</td>
+                        <td class="px-4 py-3 whitespace-nowrap text-right text-sm font-medium">
+                            <button onclick="deleteUserAdmin('${uid}', '${user.email}')" class="text-red-400 hover:text-red-300"><i class="fa-solid fa-user-slash"></i> Delete User DB</button>
+                        </td>
+                    </tr>
+                `;
+            }
+
+            document.getElementById('admin-loader').classList.add('hidden');
+            showAdminTab('sites'); // Default view
+        } catch(e) {
+            console.error("Admin Load Error:", e);
+            document.getElementById('admin-loader').innerHTML = `<p class="text-red-400">Error loading data: ${e.message}</p>`;
+        }
+    }
+
+    window.showAdminTab = (tab) => {
+        document.querySelectorAll('.admin-tab-content').forEach(el => el.classList.add('hidden'));
+        document.querySelectorAll('button[id^="admin-tab-"]').forEach(el => {
+            el.classList.remove('border-blue-500', 'font-bold', 'text-white');
+            el.classList.add('border-transparent', 'text-gray-500');
+        });
+        
+        document.getElementById(`admin-content-${tab}`).classList.remove('hidden');
+        const tabBtn = document.getElementById(`admin-tab-${tab}`);
+        tabBtn.classList.add('border-blue-500', 'font-bold', 'text-white');
+        tabBtn.classList.remove('border-transparent', 'text-gray-500');
+    }
+
+    window.deleteSiteAdmin = (id, name) => {
+        Swal.fire({
+            title: 'Admin Deletion!',
+            html: `Permanently delete site <strong>${name}</strong> (ID: ${id})?`,
+            icon: 'warning',
+            showCancelButton: true,
+            confirmButtonColor: '#d33',
+            confirmButtonText: 'Yes, DELETE SITE!'
+        }).then((result) => {
+            if (result.isConfirmed) {
+                remove(ref(db, `websites/${id}`)).then(() => {
+                    loadAdminData(); // Refresh the panel
+                    Swal.fire('Deleted!', 'Site has been deleted by Admin.', 'success');
+                });
+            }
+        })
+    };
+    
+    window.deleteUserAdmin = (uid, email) => {
+         Swal.fire({
+            title: 'Admin Deletion!',
+            html: `Permanently delete user <strong>${email}</strong>'s DB record (UID: ${uid})?<br><br><span class="text-red-500"><strong>WARNING:</strong> This action does not delete the user's Firebase **Authentication** account. You must delete that manually if needed.</span>`,
+            icon: 'error',
+            showCancelButton: true,
+            confirmButtonColor: '#d33',
+            confirmButtonText: 'Yes, DELETE USER DB RECORD!'
+        }).then((result) => {
+            if (result.isConfirmed) {
+                remove(ref(db, `users/${uid}`)).then(() => {
+                    loadAdminData(); // Refresh the panel
+                    Swal.fire('Deleted!', 'User DB record has been deleted by Admin. (Sites remain until manually deleted)', 'warning');
+                });
+            }
+        })
+    };
+
+    // --- NEW DOWNLOAD FUNCTION FOR ADMIN PANEL ---
+    window.downloadSiteAdmin = async (id, siteName) => {
+        const loadingToast = Swal.fire({
+            title: 'Preparing Download...',
+            text: 'Fetching HTML content from database.',
+            icon: 'info',
+            allowOutsideClick: false,
+            showConfirmButton: false,
+            didOpen: () => {
+                Swal.showLoading();
+            }
+        });
+
+        try {
+            const snapshot = await get(child(ref(db), `websites/${id}`));
+            if (!snapshot.exists()) {
+                loadingToast.close();
+                return Swal.fire('Error', 'Site content not found.', 'error');
+            }
+
+            const content = snapshot.val().content;
+            
+            // Create a Blob from the HTML content
+            const blob = new Blob([content], { type: 'text/html' });
+            const url = URL.createObjectURL(blob);
+
+            // Create a temporary anchor element and trigger download
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `${siteName.replace(/[^a-z0-9]/gi, '_')}-${id}.html`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+
+            // Clean up the object URL
+            URL.revokeObjectURL(url);
+            
+            loadingToast.close();
+            Swal.fire({
+                icon: 'success',
+                title: 'Download Started!',
+                text: `${siteName}.html is downloading.`
+            });
+
+        } catch (error) {
+            loadingToast.close();
+            console.error("Download Error:", error);
+            Swal.fire('Error', `Failed to download site: ${error.message}`, 'error');
+        }
+    };
+    // --- END NEW DOWNLOAD FUNCTION ---
+
+
+    // Auto Video Player Script (Fixed Version)
+    document.addEventListener("DOMContentLoaded", function() {
+        // ইউজারের কনটেন্ট এরিয়া (Body)
+        const contentBody = document.body; 
+        
+        // পেজের সব লিংক (a tag) খুঁজে বের করা
+        const links = contentBody.getElementsByTagName('a');
+        
+        // লুপ চালানো (শেষ দিক থেকে শুরু করা ভালো, যাতে ইনসার্ট করলে ইনডেক্স এলোমেলো না হয়)
+        for (let i = links.length - 1; i >= 0; i--) {
+            const href = links[i].href;
+            
+            // ইউটিউব লিংক বা শর্টস চেক করা
+            const ytMatch = href.match(/(?:youtube\.com\/(?:watch\?v=|shorts\/)|youtu\.be\/)([\w-]{11})/);
+            
+            if (ytMatch) {
+                const videoId = ytMatch[1];
+                
+                // নতুন ভিডিও প্লেয়ার (iframe) তৈরি
+                const iframe = document.createElement('iframe');
+                iframe.width = "100%"; // মোবাইলে রেসপনসিভ হবে
+                iframe.height = "315";
+                
+                // --- ভুল ঠিক করা হয়েছে এই লাইনে ---
+                iframe.src = "https://www.youtube.com/embed/" + videoId;
+                
+                iframe.frameBorder = "0";
+                iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+                iframe.allowFullscreen = true;
+                
+                // একটু স্টাইল দেওয়া
+                iframe.style.marginTop = "15px";
+                iframe.style.marginBottom = "15px";
+                iframe.style.borderRadius = "10px";
+                iframe.style.boxShadow = "0 4px 6px rgba(0,0,0,0.1)";
+                iframe.style.display = "block";
+                
+                // লিংকের ঠিক পরেই ভিডিও প্লেয়ার বসিয়ে দেওয়া
+                links[i].parentNode.insertBefore(iframe, links[i].nextSibling);
+            }
+        }
+    });
+
+</script>
+</body>
+</html>
